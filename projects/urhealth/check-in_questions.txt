@@ -1,0 +1,102 @@
+// Jesse Martinez
+
+// This page is to determine possible questions for the questionnaire. 
+// Best practice would be to have different categories to eventually add in later
+// to produce results to the user. 
+
+// We will use a simple scale for questions:
+// yes or no
+// or a scale 1-5
+
+Physical Health
+- How would you rate your physical health today?
+    + scale from 1-5
+- Have you experienced any pain for physical discomfort recently?
+    + yes or no
+- How many hours of sleep did you get last night?
+    + none
+    + less than 4
+    + 5-6
+    + 7-8
+    + 8+
+- How would you rate your quality of sleep?
+    + 1-5
+- How physically active have you been today?
+    + 1-5
+
+
+Mental and Emotional Health
+- How would you rate your mood today?
+    + 1-5
+- How stressed have you felt recently?
+    + 1-5
+- How often have you felt anxious or overwhelmed?
+    + 1-5
+- How well have you been able to focus today?
+    + 1-5
+- How supported or connected do you feel right now?
+    + 1-5
+
+Daily Habits
+- How would you rate your energy level?
+    + 1-5
+- How much water have you had today?
+    + 1-5
+- How balanced would you describe your meals today?
+    + 1-5
+- How much time have you spent relaxing or taking breaks?
+    + 1-5
+- How confident are you in maintaining healthy habits this week?
+    + 1-5
+
+Nutrition
+- How many balanced meals have you had today?
+    + 1-5
+- How often have you eaten fruits or vegetables today?
+    + 1-5
+- How satisfied are you with your eating habits?
+    + 1-5
+- Did you skip any meals today?
+    + yes or no
+
+Social well-being 
+- How connected do you feel to your friends, family, or your community?
+    + 1-5
+- Have you spent meaingful time with someone recently?
+    + yes or no
+- Do you feel comfortable asking for support when needed?
+    + yes or no
+- How lonely have you felt recently?
+    + 1-5
+
+Personal safety
+- Do you currently feel safe in your home and surroundings?
+    + yes or no
+- Have you experienced anything recently that made you feel unsafe?
+    + yes or no
+- Do you have someone you can contact during an emergency?
+    + yes or no
+
+Productivity and Responsibilities
+- How manageable did your responsibilities feel today?
+    + 1-5
+- How confident are you in completing your important tasks?
+    + 1-5
+- How often have you felt overwhelmed by school, work, or personal responsibilities?
+    + 1-5
+
+Self-Care
+- How much time did you spend doing something enjoyable today?
+    + 1-5
+- How well did you make time for yourself today?
+    + 1-5
+- How satisfied are you with your school-life/work-life balance?
+    + 1-5
+
+Substance Use
+- Have you used caffeine today?
+    + yes or no
+- Have you used tobacco, alcohol, or other substances recently?
+    + yes or no
+- Did any substance use affect your sleep, mood, or daily activities?
+    + yes or no
