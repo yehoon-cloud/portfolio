@@ -1,16 +1,20 @@
 import java.util.ArrayList;
+import java.util.Arrays;
 
 public class ThreeCardLogic {
 
-    private static boolean isStraight(ArrayList<Card> c) {
-        int r1 = c.get(0).getRank();
-        int r2 = c.get(1).getRank();
-        int r3 = c.get(2).getRank();
+    private static int aceHigh(int rank) {
+        return rank == 1 ? 14 : rank;
+    }
 
-        boolean normal = r1 + 1 == r2 && r2 + 1 == r3;
-        boolean aceLow = r1 == 1 && r2 == 2 && r3 == 3;
-        boolean aceHigh = r1 == 12 && r2 == 13 && r3 == 1;
-        return normal || aceLow || aceHigh;
+    /** Order-independent: hands are sorted by rank with the Ace low, so Q-K-A is checked as 12-13-14. */
+    private static boolean isStraight(ArrayList<Card> c) {
+        int[] r = {aceHigh(c.get(0).getRank()), aceHigh(c.get(1).getRank()), aceHigh(c.get(2).getRank())};
+        Arrays.sort(r);
+
+        boolean normal = r[1] == r[0] + 1 && r[2] == r[1] + 1;
+        boolean aceLow = r[0] == 2 && r[1] == 3 && r[2] == 14;
+        return normal || aceLow;
     }
 
     /** Returns 1 (straight flush) through 6 (high card). Lower is better. */
@@ -29,13 +33,17 @@ public class ThreeCardLogic {
         return 6;
     }
 
-    public static boolean isDealerReady(ArrayList<Card> dealerHand) {
-        int highRank = dealerHand.get(2).getRank();
-        return highRank >= 12 || highRank == 1;
+    private static int highCard(ArrayList<Card> hand) {
+        int high = 0;
+        for (Card c : hand) {
+            high = Math.max(high, aceHigh(c.getRank()));
+        }
+        return high;
     }
 
-    private static int convertAceHigh(int rank) {
-        return rank == 1 ? 14 : rank;
+    /** The dealer qualifies with a Queen or better (Ace counts as high). */
+    public static boolean isDealerReady(ArrayList<Card> dealerHand) {
+        return highCard(dealerHand) >= 12;
     }
 
     /** Returns 1 if the player wins, -1 if the dealer wins. */
@@ -46,8 +54,8 @@ public class ThreeCardLogic {
         if (playerRank < dealerRank) return 1;
         if (playerRank > dealerRank) return -1;
 
-        int pHigh = convertAceHigh(playerHand.get(2).getRank());
-        int dHigh = convertAceHigh(dealerHand.get(2).getRank());
+        int pHigh = highCard(playerHand);
+        int dHigh = highCard(dealerHand);
         return pHigh > dHigh ? 1 : -1;
     }
 

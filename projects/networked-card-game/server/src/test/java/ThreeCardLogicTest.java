@@ -21,6 +21,28 @@ public class ThreeCardLogicTest {
     }
 
     @Test
+    public void testStraightAceHighSortedOrder() {
+        assertEquals(3, ThreeCardLogic.evalHand(hand(new Card('H', 1), new Card('C', 12), new Card('S', 13))));
+    }
+
+    @Test
+    public void testKingAceTwoIsNotStraight() {
+        assertEquals(6, ThreeCardLogic.evalHand(hand(new Card('H', 1), new Card('C', 2), new Card('S', 13))));
+    }
+
+    @Test
+    public void testDealerWithAceQualifiesInSortedOrder() {
+        assertTrue(ThreeCardLogic.isDealerReady(hand(new Card('H', 1), new Card('C', 5), new Card('S', 9))));
+    }
+
+    @Test
+    public void testAceBeatsNineAsHighCard() {
+        assertEquals(1, ThreeCardLogic.compare(
+                hand(new Card('H', 1), new Card('C', 5), new Card('S', 9)),
+                hand(new Card('D', 2), new Card('C', 5), new Card('S', 9))));
+    }
+
+    @Test
     public void testStraightFlush() {
         assertEquals(1, ThreeCardLogic.evalHand(hand(new Card('H', 10), new Card('H', 11), new Card('H', 12))));
     }
