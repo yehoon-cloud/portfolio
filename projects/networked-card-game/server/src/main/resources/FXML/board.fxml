@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="BoardController" fx:id="root">
+
+    <left>
+        <VBox spacing="10" BorderPane.alignment="CENTER">
+        	<padding>
+                <Insets top="10" right="5" bottom="10" left="10"/>
+            </padding>
+            
+            <Label text="Client Status" />
+            <ListView fx:id="logArea" prefWidth="170"/>
+        </VBox>
+    </left>
+
+
+    <center>
+        <VBox spacing="10">
+        	<padding>
+                <Insets top="10" right="10" bottom="10" left="5"/>
+            </padding>
+            
+            <Label text="Client States" />
+            <TableView fx:id="clientsTableView" prefWidth="400" maxWidth="400">
+                <columns>
+                    <TableColumn fx:id="clientColumn" text="Client #" prefWidth="50"/>
+                    <TableColumn fx:id="numPlayColumn" text="NumPlay" prefWidth="80"/>
+                    <TableColumn fx:id="betColumn" text="Bet" prefWidth="80"/>
+                    <TableColumn fx:id="earnedColumn" text="Earned" prefWidth="90"/>
+                    <TableColumn fx:id="totalColumn" text="Total" prefWidth="100"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+
+
+   <top>
+	    <BorderPane>
+	        <padding>
+	            <Insets top="15" right="15" bottom="15" left="15"/>
+	        </padding>
+	
+	        <left>
+	            <HBox spacing="10" alignment="CENTER_LEFT">
+	                <Label text="Server Port:"/>
+	                <Label fx:id="portLabel" text="0"/>
+	            </HBox>
+	        </left>
+	
+	        <right>
+	            <HBox alignment="TOP_RIGHT">
+	                <Button fx:id="stopButton" text="Stop Server"/>
+	            </HBox>
+	        </right>
+	
+	    </BorderPane>
+	</top>
+
+</BorderPane>

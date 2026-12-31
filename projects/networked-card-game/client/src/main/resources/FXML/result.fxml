@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" styleClass="border" fx:controller="ResultController" fx:id="root" prefWidth="400" prefHeight="250">
+
+    <center>
+        <VBox spacing="20" alignment="CENTER" prefWidth="400" prefHeight="250">
+            <Label fx:id="resultLabel" style="-fx-font-size: 26px; -fx-font-weight: bold;" />
+            <Label fx:id="amountLabel" style="-fx-font-size: 18px;" />
+            <HBox spacing="20" alignment="CENTER">
+                <Button fx:id="playAgainButton" text="Play Again" />
+                <Button fx:id="exitButton" text="Exit" />
+            </HBox>
+        </VBox>
+    </center>
+
+</BorderPane>

@@ -17,6 +17,7 @@ Projects that were team efforts are marked as such. For those, the README lists 
 | [Pet Adoption Platform](projects/pet-adoption) | Team project | Web app connecting adopters and shelters. I built the adopter home, applications, bookmarks, and shelter setup. | Next.js, TypeScript, Supabase |
 | [URHealth: Daily Wellness Check-In](projects/urhealth) | Team project | Desktop wellness app with check-ins, a dashboard, progress tracking, and guided activities. I built the dashboard and progress features. | Python, Tkinter, SQLite |
 | [Lakeshore Soccer League Database](projects/sports-league-db) | Team project | Relational database design and web app for a community soccer league. | Python, MySQL, JavaScript |
+| [Networked 3-Card Poker](projects/networked-card-game) | Client-server game | Multiplayer 3-card poker over TCP sockets. A JavaFX client for players and a server board that tracks up to eight connected players. | Java, JavaFX, Maven |
 
 ## About AI assistance
 
