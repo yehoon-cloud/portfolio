@@ -48,8 +48,8 @@ public class ThreeCardLogicTest {
                 hand(new Card('H', 4), new Card('C', 7), new Card('S', 9)),
                 hand(new Card('D', 4), new Card('C', 7), new Card('H', 9))));
         assertEquals(0, ThreeCardLogic.evalGameWinning(
-                hand(new Card('H', 4), new Card('C', 7), new Card('S', 9)),
-                hand(new Card('D', 4), new Card('C', 7), new Card('H', 9)), 10, 10));
+                hand(new Card('H', 4), new Card('C', 7), new Card('S', 12)),
+                hand(new Card('D', 4), new Card('C', 7), new Card('H', 12)), 10, 10));
     }
 
     @Test
