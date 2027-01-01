@@ -74,8 +74,8 @@ public class ThreeCardLogic {
         int rank = evalHand(playerHand);
         if (rank == 1) return 40 * pairPlusBet;
         if (rank == 2) return 30 * pairPlusBet;
-        if (rank == 3) return 5 * pairPlusBet;
-        if (rank == 4) return 4 * pairPlusBet;
+        if (rank == 3) return 6 * pairPlusBet;
+        if (rank == 4) return 3 * pairPlusBet;
         if (rank == 5) return pairPlusBet;
         return -pairPlusBet;
     }

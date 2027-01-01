@@ -198,7 +198,7 @@ public class GameController implements Initializable {
 
     private void showPlayResult(PokerInfo result) {
         if (!ThreeCardLogic.isDealerReady(result.getDealerHand())) {
-            infoArea.setText("Dealer does not have at least Queen high\nante wager is pushed.");
+            infoArea.setText("Dealer does not have at least Queen high\nAnte pays 1:1. Play pushes.");
             return;
         }
         int round = result.getGameWinnings() + result.getPairPlusWinnings();

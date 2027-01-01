@@ -9,6 +9,7 @@ Projects that were team efforts are marked as such. For those, the README lists 
 | Project | Type | Summary | Stack |
 |---|---|---|---|
 | [LLM Item Generation Pilot](projects/pilot-llm-item-generation) | Research pilot | Generates algebra solutions with a local LLM, plants known errors, and measures how often readers catch them. Includes the item-generation and scoring pipeline. | Python, Ollama (Qwen 2.5) |
+| [LLM Solution Judge](projects/solution-judge) | Follow-up study | Tests whether a local LLM can find the first wrong line in AI-generated algebra solutions, and compares it with the pilot's human readers on the same 72 solutions. | Python, Ollama (Qwen 2.5) |
 
 ## Software and data projects
 

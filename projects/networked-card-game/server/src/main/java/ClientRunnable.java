@@ -101,7 +101,7 @@ class ClientRunnable implements Runnable {
         int ppWinnings = ThreeCardLogic.evalPPWinning(info.getPlayerHand(), pp);
         int net = ppWinnings - ante;
 
-        info.setGameWinnings(net);
+        info.setGameWinnings(-ante);
         info.setPairPlusWinnings(ppWinnings);
         info.addToTotal(net);
         info.incrementNumPlay();

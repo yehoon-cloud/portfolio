@@ -77,7 +77,8 @@ public class ThreeCardLogicTest {
     @Test
     public void testPairPlusWinnings() {
         assertEquals(5, ThreeCardLogic.evalPPWinning(hand(new Card('H', 5), new Card('C', 5), new Card('D', 9)), 5));
-        assertEquals(20, ThreeCardLogic.evalPPWinning(hand(new Card('H', 2), new Card('H', 7), new Card('H', 9)), 5));
+        assertEquals(15, ThreeCardLogic.evalPPWinning(hand(new Card('H', 2), new Card('H', 7), new Card('H', 9)), 5));
+        assertEquals(30, ThreeCardLogic.evalPPWinning(hand(new Card('H', 1), new Card('C', 2), new Card('S', 3)), 5));
         assertEquals(200, ThreeCardLogic.evalPPWinning(hand(new Card('S', 10), new Card('S', 11), new Card('S', 12)), 5));
     }
 
@@ -104,14 +105,14 @@ public class ThreeCardLogicTest {
 
     @Test
     public void testCalculateWinningsFlushVsDealerQualify() {
-        assertEquals(10, ThreeCardLogic.calculateWinnings(
+        assertEquals(5, ThreeCardLogic.calculateWinnings(
                 hand(new Card('H', 2), new Card('H', 5), new Card('H', 9)),
                 hand(new Card('C', 10), new Card('D', 11), new Card('S', 12)), 5, 5, 5));
     }
 
     @Test
     public void testCalculateWinningsDealerNotQualifyWithPPWin() {
-        assertEquals(25, ThreeCardLogic.calculateWinnings(
+        assertEquals(20, ThreeCardLogic.calculateWinnings(
                 hand(new Card('H', 2), new Card('H', 5), new Card('H', 9)),
                 hand(new Card('C', 3), new Card('D', 7), new Card('S', 11)), 5, 5, 5));
     }
