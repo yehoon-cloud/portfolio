@@ -43,6 +43,16 @@ public class ThreeCardLogicTest {
     }
 
     @Test
+    public void testTieIsPush() {
+        assertEquals(0, ThreeCardLogic.compare(
+                hand(new Card('H', 4), new Card('C', 7), new Card('S', 9)),
+                hand(new Card('D', 4), new Card('C', 7), new Card('H', 9))));
+        assertEquals(0, ThreeCardLogic.evalGameWinning(
+                hand(new Card('H', 4), new Card('C', 7), new Card('S', 9)),
+                hand(new Card('D', 4), new Card('C', 7), new Card('H', 9)), 10, 10));
+    }
+
+    @Test
     public void testStraightFlush() {
         assertEquals(1, ThreeCardLogic.evalHand(hand(new Card('H', 10), new Card('H', 11), new Card('H', 12))));
     }

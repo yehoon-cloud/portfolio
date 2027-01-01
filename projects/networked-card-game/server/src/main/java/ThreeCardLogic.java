@@ -46,7 +46,7 @@ public class ThreeCardLogic {
         return highCard(dealerHand) >= 12;
     }
 
-    /** Returns 1 if the player wins, -1 if the dealer wins. */
+    /** Returns 1 if the player wins, -1 if the dealer wins, 0 on a push (same hand value and high card). */
     public static int compare(ArrayList<Card> playerHand, ArrayList<Card> dealerHand) {
         int playerRank = evalHand(playerHand);
         int dealerRank = evalHand(dealerHand);
@@ -56,6 +56,7 @@ public class ThreeCardLogic {
 
         int pHigh = highCard(playerHand);
         int dHigh = highCard(dealerHand);
+        if (pHigh == dHigh) return 0;
         return pHigh > dHigh ? 1 : -1;
     }
 
